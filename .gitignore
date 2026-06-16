@@ -1,0 +1,31 @@
+# Dependencias
+node_modules/
+.pnpm-store/
+
+# Builds
+dist/
+build/
+.next/
+out/
+
+# Entorno y secretos (NUNCA subir)
+.env
+.env.*
+!.env.example
+*.pem
+**/serviceAccountKey.json
+**/google-services.json
+
+# Prisma
+apps/api/prisma/*.db
+
+# Logs / sistema
+*.log
+npm-debug.log*
+.DS_Store
+coverage/
+
+# Editores
+.idea/
+.vscode/*
+!.vscode/extensions.json
