@@ -29,3 +29,10 @@ coverage/
 .idea/
 .vscode/*
 !.vscode/extensions.json
+
+# === SOLO LOCAL (sensible, NO subir a GitHub) ===
+# Documentación interna (SRS, arquitectura, guía AWS, MER)
+docs/
+*.uml
+# Esquema / scripts de base de datos
+db/
